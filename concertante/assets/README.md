@@ -98,9 +98,9 @@ No CSS filters, opacity or blend modes are applied.
 ## Performance videos (cover entry and player)
 
 - The three premieres of 2026-11-16 are unlisted YouTube videos on the channel
-  OH Jung-Woong, gathered in one playlist (`PLT-mNQTi_ypg`; its visibility is the owner's setting):
-  I 첼로 소나타 `WYLQf53GKvk` (11:46), II 콘체르토 그로소 `LXGoekHrik4` (16:22),
-  III 첼로와 현악기들을 위한 콘체르탄테 `a13sUMmvzpE` (19:35). Lengths are what
+  OH Jung-Woong, gathered in one playlist (`PLN1rEPvD1vfQ`; its visibility is the owner's setting):
+  I 첼로 소나타 `HErVWmbLBoQ` (11:53), II 콘체르토 그로소 `JMtj3haeHkc` (16:38),
+  III 첼로와 현악기들을 위한 콘체르탄테 `xZumK7eajqM` (19:19). Lengths are what
   the embedded player shows; change them with the videos.
 - Cover: the outlined 「영상」 box in the empty right slot of the top bar (the
   place of the removed booking button) jumps to `#concertante-video`, the VIDEO
