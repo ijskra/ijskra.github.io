@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#eee9f1"/><path d="M0 8h32M0 12h32M0 16h32M0 20h32M0 24h32" fill="none" stroke="#b9a8c6" stroke-width="1.2"/><ellipse cx="13.5" cy="20" rx="4.4" ry="3.2" transform="rotate(-22 13.5 20)" fill="#3d3147"/><path d="M17.4 19V6" fill="none" stroke="#3d3147" stroke-width="1.6" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>오정웅 손글씨</title>
+  <style>
+    svg { color: #302833; }
+    @media (prefers-color-scheme: dark) { svg { color: #f3e9df; } }
+    .small { display: none; }
+    @media (max-width: 24px) { .large { display: none; } .small { display: inline; } }
+  </style>
+  <g fill="currentColor">
+    <path class="large" d="M5 33.3C7.6 36.3 12 36.8 13.1 34.3C14 32.2 12.6 29.9 14.8 29.2C16.4 28.6 18 30.1 19.2 31.9C24.6 28.5 33 17 40.6 9.5C42 8.1 43.5 8.1 44.2 9.3C44.9 10.3 44.4 11.9 43.6 13.9L32.8 42.4C39.7 34.4 49.2 24.4 58.5 17.1C59.2 16.6 59.7 17.1 59 17.9C49.8 27 37.2 41.8 26.3 56.2C25.3 57.6 23.9 58 22.9 57.1C21.8 56.2 22.1 54.9 23 53.2C29.7 40.3 35.8 27.3 39.9 14.6C33.8 20.6 26.5 30.8 19.7 35.4C14.5 39.1 7.4 38.6 4.8 34.1C4.5 33.6 4.6 33.1 5 33.3Z"/>
+    <path class="small" d="M3 32Q10 38 13 32Q14 25 20 30C25 26 34 13 40 7Q44 3 46 8Q47 10 44 16L35 39Q45 27 58 17Q61 15 60 18Q41 38 26 58Q23 62 21 58Q20 56 23 50Q32 32 39 14Q29 26 21 34Q12 43 4 36Q1 33 3 32Z"/>
+  </g>
+</svg>

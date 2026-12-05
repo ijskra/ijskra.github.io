@@ -7,6 +7,7 @@ const root = path.resolve(__dirname, '..');
 // Stylesheet and script carry a content hash so a new version is never mixed with a cached old one.
 // Hash the LF form: a Windows checkout (CRLF) must build the same pages as CI.
 const version = file => createHash('sha256').update(fs.readFileSync(path.join(root, file), 'utf8').replace(/\r\n/g, '\n')).digest('hex').slice(0, 12);
+const iconVersion = version('assets/favicon.svg');
 const cssVersion = version('assets/site.css'), jsVersion = version('assets/site.js');
 const source = fs.readFileSync(path.join(root, 'src/component.html'), 'utf8');
 const script = source.match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
@@ -124,7 +125,7 @@ for (const lang of ['ko','en']) {
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}"><link rel="alternate" hreflang="ko" href="${origin}/"><link rel="alternate" hreflang="en" href="${origin}/en/"><link rel="alternate" hreflang="x-default" href="${origin}/">
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(v.heroName+' — '+v.heroRole)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:locale" content="${lang==='ko'?'ko_KR':'en_US'}"><meta property="og:image" content="${shareImage}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(v.heroName)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" href="/assets/favicon-32.png?v=${iconVersion}" sizes="32x32" type="image/png"><link rel="icon" href="/assets/favicon.svg?v=${iconVersion}" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=${iconVersion}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=${cssVersion}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
