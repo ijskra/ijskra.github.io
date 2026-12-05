@@ -28,7 +28,7 @@
 
 사진을 교체할 때는 Pillow 설치 후 `python scripts/optimize-images.py`로 두 WebP를 재생성합니다.
 
-파비콘은 오선 위의 음표를 그린 `assets/favicon.svg`와, 같은 그림의 PNG 두 장(`favicon-32.png`, 홈 화면용 `apple-touch-icon.png`)입니다.
+파비콘은 짙은 보라색 바탕에 성씨 ‘오’를 새긴 `assets/favicon.svg`와, 같은 그림의 PNG 두 장(`favicon-32.png`, 홈 화면용 `apple-touch-icon.png`)입니다.
 
 링크를 공유할 때 보이는 그림은 `assets/og-ko.jpg`, `assets/og-en.jpg`(1200×630)입니다. 사진·손글씨·이름·직함을 바꾼 뒤에는 `/scripts/share-card.html`을 브라우저로 열어 두 장을 다시 내려받아 덮어씁니다. 오려 낸 `photo-lines-cut.png`는 종이 위에 겹쳐 쓰는 용도라 공유 그림으로는 쓰지 않습니다.
 
